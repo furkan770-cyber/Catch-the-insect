@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Böcek Yakalama Oyunu</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; }
+        #game-area { width: 500px; height: 400px; border: 2px solid black; margin: 20px auto; position: relative; overflow: hidden; background: #f0f0f0; }
+        .insect { width: 40px; position: absolute; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Böceği Yakala!</h1>
+    <p>Skor: <span id="score">0</span></p>
+    <div id="game-area">
+        <img src="https://www.svgrepo.com/show/405402/ant.svg" class="insect" id="insect" style="top: 50px; left: 50px;">
+    </div>
+</body>
+</html>
